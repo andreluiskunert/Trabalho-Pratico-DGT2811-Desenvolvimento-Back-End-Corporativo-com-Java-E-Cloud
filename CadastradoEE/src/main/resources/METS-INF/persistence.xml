@@ -1,0 +1,12 @@
+<persistence version="2.2"
+xmlns="http://xmlns.jcp.org/xml/ns/persistence">
+
+<persistence-unit name="CadastroEEPU">
+
+<jta-data-source>
+jdbc/loja
+</jta-data-source>
+
+</persistence-unit>
+
+</persistence>
